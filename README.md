@@ -13,6 +13,9 @@ I'm a backend developer in Lisbon. At work I build Java and Spring Boot services
 - [Umbra](https://umbra.ayydany.com): endless ambient soundscapes in your browser
 - [Wayfinder](https://wayfinder.ayydany.com): shows which cashback programmes list a shop before you buy (just Portugal for now)
 - [Olympics Visualization](https://olympics.ayydany.com): a D3 dashboard of Summer Olympics data
+
+### Catppuccin all the things
+
 - [Cactus Catppuccin](https://github.com/ayydany/hexo-theme-cactus-catppuccin): the Hexo theme behind my site
 - [Thunderbird Catppuccin](https://github.com/ayydany/thunderbird-catppuccin): Mocha Mauve for Thunderbird, with rounder corners
 
