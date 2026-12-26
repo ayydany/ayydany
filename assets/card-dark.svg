@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="252" viewBox="0 0 560 252" role="img">
+  <title>work: Java, Spring Boot, distributed systems. for fun: TypeScript, React, Cloudflare Workers. desk: Arch Linux, KDE, Obsidian. away: calisthenics, hidden cafés, co-op RPGs</title>
+  <style>
+    text { font: 15px ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, "Noto Sans Mono", monospace; fill: #cdd6f4; }
+    .label { fill: #cba6f7; }
+    .prompt { fill: #a6e3a1; }
+    .cursor { fill: #cdd6f4; animation: blink 1.2s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="559" height="251" rx="12" fill="#1e1e2e" stroke="#313244"/>
+  <text x="28" y="44"><tspan class="prompt">❯</tspan> fastfetch</text>
+  <text x="28" y="80" class="label">work</text>
+  <text x="128" y="80">Java, Spring Boot, distributed systems</text>
+  <text x="28" y="108" class="label">for fun</text>
+  <text x="128" y="108">TypeScript, React, Cloudflare Workers</text>
+  <text x="28" y="136" class="label">desk</text>
+  <text x="128" y="136">Arch Linux, KDE, Obsidian</text>
+  <text x="28" y="164" class="label">away</text>
+  <text x="128" y="164">calisthenics, hidden cafés, co-op RPGs</text>
+  <circle cx="134" cy="187" r="6" fill="#f38ba8"/>
+  <circle cx="156" cy="187" r="6" fill="#fab387"/>
+  <circle cx="178" cy="187" r="6" fill="#f9e2af"/>
+  <circle cx="200" cy="187" r="6" fill="#a6e3a1"/>
+  <circle cx="222" cy="187" r="6" fill="#89b4fa"/>
+  <circle cx="244" cy="187" r="6" fill="#cba6f7"/>
+  <text x="28" y="228" class="prompt">❯</text>
+  <rect x="46" y="215" width="9" height="17" class="cursor"/>
+</svg>
