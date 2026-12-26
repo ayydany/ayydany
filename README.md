@@ -12,6 +12,7 @@ I'm a backend developer in Lisbon. At work I build Java and Spring Boot services
 - [Kinpool](https://kinpool.ayydany.com): finds co-op games your Steam family can play tonight
 - [Umbra](https://umbra.ayydany.com): endless ambient soundscapes in your browser
 - [Wayfinder](https://wayfinder.ayydany.com): shows which cashback programmes list a shop before you buy (just Portugal for now)
+- [Shard](https://github.com/ayydany/shard): my Obsidian tasks, reminders and journal in the KDE panel, and Claude Code sessions in the Mac menu bar
 - [Olympics Visualization](https://olympics.ayydany.com): a D3 dashboard of Summer Olympics data
 
 ### Silly games
@@ -21,6 +22,7 @@ I'm a backend developer in Lisbon. At work I build Java and Spring Boot services
 ### Catppuccin all the things
 
 - [Cactus Catppuccin](https://github.com/ayydany/hexo-theme-cactus-catppuccin): the Hexo theme behind my site
+- [Atlaspuccin](https://github.com/ayydany/obsidian-atlaspuccin): an Obsidian theme with pill tabs, coloured folders and a black mode for phones
 - [Thunderbird Catppuccin](https://github.com/ayydany/thunderbird-catppuccin): Mocha Mauve for Thunderbird, with rounder corners
 
 ### Lately on the blog
