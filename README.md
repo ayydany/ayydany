@@ -35,4 +35,4 @@ I'm a backend developer in Lisbon. At work I build Java and Spring Boot services
 
 More at [ayydany.com](https://ayydany.com), or say hi on [LinkedIn](https://www.linkedin.com/in/ayydany) or by [email](mailto:me@ayydany.com).
 
-<a href="https://buymeacoffee.com/ayydany"><img src="assets/buy-me-a-coffee.svg" height="40" alt="Buy me a coffee"></a>
+<a href="https://www.buymeacoffee.com/ayydany"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a>
