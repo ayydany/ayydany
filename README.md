@@ -17,7 +17,7 @@ I'm a backend developer in Lisbon. At work I build Java and Spring Boot services
 
 ### Silly games
 
-- [Meow Arena](https://meow.ayydany.com): real cats bouncing around an arena until one team is left (work in progress)
+- [Meowrena](https://meow.ayydany.com): real cats bouncing around an arena until one team is left (work in progress)
 
 ### Catppuccin all the things
 
